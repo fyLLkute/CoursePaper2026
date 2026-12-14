@@ -1,0 +1,9 @@
+# Права доступу до топіків (для mosquitto.secure.conf)
+
+user agent
+topic readwrite pcmon/#
+
+# телефон лише читає дані; писати може тільки ping для виміру затримки
+user phone
+topic read pcmon/#
+topic write pcmon/+/ping

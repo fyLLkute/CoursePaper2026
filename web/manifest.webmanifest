@@ -1,0 +1,14 @@
+{
+  "name": "PC Monitor",
+  "short_name": "PC Monitor",
+  "description": "Телеметрія ПК у реальному часі",
+  "lang": "uk",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0b0b",
+  "theme_color": "#0b0b0b",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

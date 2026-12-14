@@ -1,0 +1,2090 @@
+{
+ "pc": "desktop-p2nn693",
+ "idle_s": 30,
+ "load_s": 90,
+ "cool_s": 60,
+ "t_load_ms": 1796823010777,
+ "t_unload_ms": 1796823100869,
+ "rows": [
+  {
+   "t": 1796822981652,
+   "cpu_load": 17.5,
+   "cpu_temp": 67.0,
+   "cpu_freq": 3356,
+   "cpu_power": 19.7,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796822982649,
+   "cpu_load": 11.7,
+   "cpu_temp": 71.0,
+   "cpu_freq": 2442,
+   "cpu_power": 30.5,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796822983663,
+   "cpu_load": 8.7,
+   "cpu_temp": 67.0,
+   "cpu_freq": 3439,
+   "cpu_power": 18.2,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796822984663,
+   "cpu_load": 12.2,
+   "cpu_temp": 87.0,
+   "cpu_freq": 4204,
+   "cpu_power": 20.2,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796822985637,
+   "cpu_load": 14.9,
+   "cpu_temp": 79.0,
+   "cpu_freq": 4187,
+   "cpu_power": 22.8,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796822986656,
+   "cpu_load": 17.7,
+   "cpu_temp": 76.0,
+   "cpu_freq": 4187,
+   "cpu_power": 28.3,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796822987642,
+   "cpu_load": 14.2,
+   "cpu_temp": 90.0,
+   "cpu_freq": 4204,
+   "cpu_power": 29.2,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796822988642,
+   "cpu_load": 13.6,
+   "cpu_temp": 67.0,
+   "cpu_freq": 2908,
+   "cpu_power": 20.2,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796822989648,
+   "cpu_load": 13.9,
+   "cpu_temp": 87.0,
+   "cpu_freq": 4187,
+   "cpu_power": 23.1,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796822990661,
+   "cpu_load": 7.9,
+   "cpu_temp": 70.0,
+   "cpu_freq": 3838,
+   "cpu_power": 22.3,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796822991653,
+   "cpu_load": 9.1,
+   "cpu_temp": 65.0,
+   "cpu_freq": 3074,
+   "cpu_power": 17.2,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796822992680,
+   "cpu_load": 11.8,
+   "cpu_temp": 67.0,
+   "cpu_freq": 3090,
+   "cpu_power": 20.6,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796822993662,
+   "cpu_load": 11.2,
+   "cpu_temp": 65.0,
+   "cpu_freq": 3090,
+   "cpu_power": 16.9,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796822994656,
+   "cpu_load": 10.0,
+   "cpu_temp": 65.0,
+   "cpu_freq": 3838,
+   "cpu_power": 17.8,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796822995688,
+   "cpu_load": 7.4,
+   "cpu_temp": 67.0,
+   "cpu_freq": 3240,
+   "cpu_power": 17.5,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796822996638,
+   "cpu_load": 11.0,
+   "cpu_temp": 65.0,
+   "cpu_freq": 3639,
+   "cpu_power": 17.1,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796822997640,
+   "cpu_load": 7.5,
+   "cpu_temp": 64.0,
+   "cpu_freq": 3639,
+   "cpu_power": 19.1,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796822998656,
+   "cpu_load": 6.5,
+   "cpu_temp": 63.0,
+   "cpu_freq": 3024,
+   "cpu_power": 17.0,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796822999661,
+   "cpu_load": 9.9,
+   "cpu_temp": 64.0,
+   "cpu_freq": 2874,
+   "cpu_power": 16.8,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823000637,
+   "cpu_load": 12.2,
+   "cpu_temp": 95.0,
+   "cpu_freq": 4220,
+   "cpu_power": 25.6,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823001642,
+   "cpu_load": 10.8,
+   "cpu_temp": 76.0,
+   "cpu_freq": 4154,
+   "cpu_power": 21.2,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823002640,
+   "cpu_load": 12.3,
+   "cpu_temp": 76.0,
+   "cpu_freq": 3024,
+   "cpu_power": 27.2,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823003638,
+   "cpu_load": 10.1,
+   "cpu_temp": 68.0,
+   "cpu_freq": 2891,
+   "cpu_power": 27.9,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823004656,
+   "cpu_load": 8.7,
+   "cpu_temp": 65.0,
+   "cpu_freq": 2542,
+   "cpu_power": 21.2,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823005635,
+   "cpu_load": 11.3,
+   "cpu_temp": 64.0,
+   "cpu_freq": 4038,
+   "cpu_power": 17.1,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823006658,
+   "cpu_load": 11.8,
+   "cpu_temp": 63.0,
+   "cpu_freq": 3705,
+   "cpu_power": 16.1,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823007649,
+   "cpu_load": 8.1,
+   "cpu_temp": 63.0,
+   "cpu_freq": 2658,
+   "cpu_power": 18.0,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823008642,
+   "cpu_load": 8.2,
+   "cpu_temp": 65.0,
+   "cpu_freq": 3290,
+   "cpu_power": 17.5,
+   "gpu_temp": 59.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823009665,
+   "cpu_load": 10.2,
+   "cpu_temp": 63.0,
+   "cpu_freq": 3722,
+   "cpu_power": 16.5,
+   "gpu_temp": 59.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823010641,
+   "cpu_load": 12.3,
+   "cpu_temp": 63.0,
+   "cpu_freq": 1778,
+   "cpu_power": 17.0,
+   "gpu_temp": 59.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823011921,
+   "cpu_load": 85.1,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3755,
+   "cpu_power": 50.4,
+   "gpu_temp": 59.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823013479,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3572,
+   "cpu_power": 55.1,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823013930,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3572,
+   "cpu_power": 55.1,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823015289,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3539,
+   "cpu_power": 54.5,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823016193,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3539,
+   "cpu_power": 54.5,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823017289,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3489,
+   "cpu_power": 54.4,
+   "gpu_temp": 60.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823018620,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3489,
+   "cpu_power": 54.4,
+   "gpu_temp": 61.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823019462,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3489,
+   "cpu_power": 54.4,
+   "gpu_temp": 61.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823020579,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3473,
+   "cpu_power": 53.0,
+   "gpu_temp": 61.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823021253,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3556,
+   "cpu_power": 53.4,
+   "gpu_temp": 61.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823022302,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3556,
+   "cpu_power": 53.4,
+   "gpu_temp": 61.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823023972,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3456,
+   "cpu_power": 52.4,
+   "gpu_temp": 62.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823024142,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3456,
+   "cpu_power": 52.4,
+   "gpu_temp": 62.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823025399,
+   "cpu_load": 100.0,
+   "cpu_temp": 96.0,
+   "cpu_freq": 3473,
+   "cpu_power": 51.7,
+   "gpu_temp": 62.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823026545,
+   "cpu_load": 100.0,
+   "cpu_temp": 96.0,
+   "cpu_freq": 3473,
+   "cpu_power": 51.7,
+   "gpu_temp": 62.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823027699,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3456,
+   "cpu_power": 51.7,
+   "gpu_temp": 62.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823028120,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3456,
+   "cpu_power": 51.7,
+   "gpu_temp": 62.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823029320,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3489,
+   "cpu_power": 51.7,
+   "gpu_temp": 62.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823030577,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3423,
+   "cpu_power": 50.8,
+   "gpu_temp": 62.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823031854,
+   "cpu_load": 100.0,
+   "cpu_temp": 96.0,
+   "cpu_freq": 3373,
+   "cpu_power": 50.3,
+   "gpu_temp": 62.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823032088,
+   "cpu_load": 100.0,
+   "cpu_temp": 96.0,
+   "cpu_freq": 3373,
+   "cpu_power": 50.3,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823033416,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3406,
+   "cpu_power": 50.8,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823034101,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3406,
+   "cpu_power": 50.8,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823035047,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3423,
+   "cpu_power": 50.8,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823036209,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3423,
+   "cpu_power": 50.2,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823037096,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3406,
+   "cpu_power": 50.1,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823038225,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3406,
+   "cpu_power": 50.1,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823039281,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3406,
+   "cpu_power": 49.9,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823040092,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3406,
+   "cpu_power": 49.9,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823041241,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3406,
+   "cpu_power": 50.1,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823042107,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3406,
+   "cpu_power": 50.1,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823043073,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3373,
+   "cpu_power": 49.8,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823044139,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3373,
+   "cpu_power": 49.8,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823044867,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3373,
+   "cpu_power": 49.8,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823045982,
+   "cpu_load": 100.0,
+   "cpu_temp": 96.0,
+   "cpu_freq": 3406,
+   "cpu_power": 49.5,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823047032,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3390,
+   "cpu_power": 49.5,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823048287,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3373,
+   "cpu_power": 49.2,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823049317,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3356,
+   "cpu_power": 48.5,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823049880,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3373,
+   "cpu_power": 47.6,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823051086,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3356,
+   "cpu_power": 47.6,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823052191,
+   "cpu_load": 100.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 3373,
+   "cpu_power": 48.1,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823053230,
+   "cpu_load": 100.0,
+   "cpu_temp": 77.0,
+   "cpu_freq": 2110,
+   "cpu_power": 35.9,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823054249,
+   "cpu_load": 100.0,
+   "cpu_temp": 77.0,
+   "cpu_freq": 2110,
+   "cpu_power": 35.9,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823055178,
+   "cpu_load": 100.0,
+   "cpu_temp": 84.0,
+   "cpu_freq": 2559,
+   "cpu_power": 35.9,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823056116,
+   "cpu_load": 100.0,
+   "cpu_temp": 84.0,
+   "cpu_freq": 2658,
+   "cpu_power": 30.7,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823057012,
+   "cpu_load": 100.0,
+   "cpu_temp": 84.0,
+   "cpu_freq": 2658,
+   "cpu_power": 30.7,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823058071,
+   "cpu_load": 100.0,
+   "cpu_temp": 84.0,
+   "cpu_freq": 2692,
+   "cpu_power": 30.9,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823059131,
+   "cpu_load": 100.0,
+   "cpu_temp": 83.0,
+   "cpu_freq": 2692,
+   "cpu_power": 30.9,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit",
+    "ram_percent": "warn"
+   }
+  },
+  {
+   "t": 1796823060254,
+   "cpu_load": 100.0,
+   "cpu_temp": 83.0,
+   "cpu_freq": 2742,
+   "cpu_power": 32.1,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823061145,
+   "cpu_load": 100.0,
+   "cpu_temp": 85.0,
+   "cpu_freq": 2858,
+   "cpu_power": 32.1,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823062424,
+   "cpu_load": 100.0,
+   "cpu_temp": 85.0,
+   "cpu_freq": 2958,
+   "cpu_power": 31.7,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823063631,
+   "cpu_load": 100.0,
+   "cpu_temp": 85.0,
+   "cpu_freq": 2924,
+   "cpu_power": 31.7,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823063965,
+   "cpu_load": 100.0,
+   "cpu_temp": 85.0,
+   "cpu_freq": 2858,
+   "cpu_power": 35.9,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823065462,
+   "cpu_load": 100.0,
+   "cpu_temp": 86.0,
+   "cpu_freq": 2891,
+   "cpu_power": 35.4,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823066082,
+   "cpu_load": 100.0,
+   "cpu_temp": 86.0,
+   "cpu_freq": 2891,
+   "cpu_power": 35.4,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823067107,
+   "cpu_load": 100.0,
+   "cpu_temp": 88.0,
+   "cpu_freq": 2991,
+   "cpu_power": 36.2,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823067864,
+   "cpu_load": 100.0,
+   "cpu_temp": 88.0,
+   "cpu_freq": 2991,
+   "cpu_power": 36.2,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823068995,
+   "cpu_load": 100.0,
+   "cpu_temp": 86.0,
+   "cpu_freq": 2991,
+   "cpu_power": 37.2,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823070020,
+   "cpu_load": 100.0,
+   "cpu_temp": 86.0,
+   "cpu_freq": 2991,
+   "cpu_power": 37.2,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823071074,
+   "cpu_load": 100.0,
+   "cpu_temp": 88.0,
+   "cpu_freq": 3007,
+   "cpu_power": 37.9,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823072184,
+   "cpu_load": 100.0,
+   "cpu_temp": 88.0,
+   "cpu_freq": 3007,
+   "cpu_power": 37.9,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823073272,
+   "cpu_load": 100.0,
+   "cpu_temp": 89.0,
+   "cpu_freq": 3090,
+   "cpu_power": 39.3,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823074203,
+   "cpu_load": 100.0,
+   "cpu_temp": 89.0,
+   "cpu_freq": 3090,
+   "cpu_power": 39.3,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823075025,
+   "cpu_load": 100.0,
+   "cpu_temp": 89.0,
+   "cpu_freq": 3090,
+   "cpu_power": 40.1,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823076060,
+   "cpu_load": 100.0,
+   "cpu_temp": 89.0,
+   "cpu_freq": 3090,
+   "cpu_power": 40.1,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823077116,
+   "cpu_load": 100.0,
+   "cpu_temp": 92.0,
+   "cpu_freq": 3257,
+   "cpu_power": 41.0,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823078151,
+   "cpu_load": 100.0,
+   "cpu_temp": 92.0,
+   "cpu_freq": 3257,
+   "cpu_power": 41.0,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823079179,
+   "cpu_load": 100.0,
+   "cpu_temp": 92.0,
+   "cpu_freq": 3174,
+   "cpu_power": 42.8,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823080123,
+   "cpu_load": 100.0,
+   "cpu_temp": 92.0,
+   "cpu_freq": 3174,
+   "cpu_power": 42.8,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823081111,
+   "cpu_load": 100.0,
+   "cpu_temp": 92.0,
+   "cpu_freq": 3190,
+   "cpu_power": 43.3,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823081879,
+   "cpu_load": 100.0,
+   "cpu_temp": 92.0,
+   "cpu_freq": 3190,
+   "cpu_power": 43.3,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823083087,
+   "cpu_load": 100.0,
+   "cpu_temp": 86.0,
+   "cpu_freq": 2642,
+   "cpu_power": 42.5,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823084219,
+   "cpu_load": 100.0,
+   "cpu_temp": 86.0,
+   "cpu_freq": 2642,
+   "cpu_power": 42.5,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823085185,
+   "cpu_load": 100.0,
+   "cpu_temp": 92.0,
+   "cpu_freq": 3190,
+   "cpu_power": 46.5,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823086056,
+   "cpu_load": 100.0,
+   "cpu_temp": 92.0,
+   "cpu_freq": 3190,
+   "cpu_power": 46.5,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823087089,
+   "cpu_load": 100.0,
+   "cpu_temp": 91.0,
+   "cpu_freq": 3174,
+   "cpu_power": 43.6,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823088060,
+   "cpu_load": 100.0,
+   "cpu_temp": 91.0,
+   "cpu_freq": 3174,
+   "cpu_power": 43.6,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823089294,
+   "cpu_load": 100.0,
+   "cpu_temp": 92.0,
+   "cpu_freq": 3190,
+   "cpu_power": 43.1,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823090143,
+   "cpu_load": 100.0,
+   "cpu_temp": 92.0,
+   "cpu_freq": 3190,
+   "cpu_power": 43.1,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823090942,
+   "cpu_load": 100.0,
+   "cpu_temp": 92.0,
+   "cpu_freq": 3223,
+   "cpu_power": 44.4,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823092220,
+   "cpu_load": 100.0,
+   "cpu_temp": 92.0,
+   "cpu_freq": 3223,
+   "cpu_power": 44.4,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823093207,
+   "cpu_load": 100.0,
+   "cpu_temp": 92.0,
+   "cpu_freq": 3190,
+   "cpu_power": 44.5,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823094150,
+   "cpu_load": 100.0,
+   "cpu_temp": 92.0,
+   "cpu_freq": 3190,
+   "cpu_power": 44.5,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823095428,
+   "cpu_load": 100.0,
+   "cpu_temp": 92.0,
+   "cpu_freq": 3223,
+   "cpu_power": 44.4,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823096445,
+   "cpu_load": 100.0,
+   "cpu_temp": 93.0,
+   "cpu_freq": 3223,
+   "cpu_power": 44.4,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823096928,
+   "cpu_load": 100.0,
+   "cpu_temp": 93.0,
+   "cpu_freq": 3190,
+   "cpu_power": 43.6,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823098083,
+   "cpu_load": 100.0,
+   "cpu_temp": 93.0,
+   "cpu_freq": 3190,
+   "cpu_power": 43.6,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823099318,
+   "cpu_load": 100.0,
+   "cpu_temp": 86.0,
+   "cpu_freq": 3074,
+   "cpu_power": 42.6,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823100108,
+   "cpu_load": 100.0,
+   "cpu_temp": 86.0,
+   "cpu_freq": 3074,
+   "cpu_power": 42.6,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823100885,
+   "cpu_load": 100.0,
+   "cpu_temp": 92.0,
+   "cpu_freq": 3090,
+   "cpu_power": 44.7,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823101657,
+   "cpu_load": 71.0,
+   "cpu_temp": 92.0,
+   "cpu_freq": 3090,
+   "cpu_power": 44.7,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823102651,
+   "cpu_load": 19.7,
+   "cpu_temp": 83.0,
+   "cpu_freq": 4038,
+   "cpu_power": 35.5,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823103651,
+   "cpu_load": 10.0,
+   "cpu_temp": 73.0,
+   "cpu_freq": 3639,
+   "cpu_power": 24.6,
+   "gpu_temp": 64.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823104637,
+   "cpu_load": 8.2,
+   "cpu_temp": 68.0,
+   "cpu_freq": 4137,
+   "cpu_power": 19.1,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823105651,
+   "cpu_load": 8.0,
+   "cpu_temp": 68.0,
+   "cpu_freq": 3938,
+   "cpu_power": 17.6,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823106651,
+   "cpu_load": 9.1,
+   "cpu_temp": 67.0,
+   "cpu_freq": 3140,
+   "cpu_power": 16.4,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823107646,
+   "cpu_load": 15.0,
+   "cpu_temp": 97.0,
+   "cpu_freq": 4054,
+   "cpu_power": 29.2,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823108650,
+   "cpu_load": 7.7,
+   "cpu_temp": 71.0,
+   "cpu_freq": 3589,
+   "cpu_power": 19.5,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823109653,
+   "cpu_load": 7.5,
+   "cpu_temp": 67.0,
+   "cpu_freq": 2991,
+   "cpu_power": 16.3,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823110660,
+   "cpu_load": 6.9,
+   "cpu_temp": 67.0,
+   "cpu_freq": 4087,
+   "cpu_power": 16.5,
+   "gpu_temp": 63.0,
+   "alerts": {
+    "cpu_temp": "crit",
+    "cpu_load": "crit"
+   }
+  },
+  {
+   "t": 1796823111663,
+   "cpu_load": 10.8,
+   "cpu_temp": 67.0,
+   "cpu_freq": 3390,
+   "cpu_power": 16.8,
+   "gpu_temp": 62.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823112659,
+   "cpu_load": 13.2,
+   "cpu_temp": 79.0,
+   "cpu_freq": 1994,
+   "cpu_power": 23.5,
+   "gpu_temp": 62.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823113666,
+   "cpu_load": 24.0,
+   "cpu_temp": 67.0,
+   "cpu_freq": 3905,
+   "cpu_power": 16.2,
+   "gpu_temp": 62.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823114653,
+   "cpu_load": 19.4,
+   "cpu_temp": 98.0,
+   "cpu_freq": 4187,
+   "cpu_power": 36.0,
+   "gpu_temp": 62.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823115655,
+   "cpu_load": 15.7,
+   "cpu_temp": 67.0,
+   "cpu_freq": 4220,
+   "cpu_power": 21.3,
+   "gpu_temp": 62.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823116657,
+   "cpu_load": 8.4,
+   "cpu_temp": 66.0,
+   "cpu_freq": 2941,
+   "cpu_power": 18.9,
+   "gpu_temp": 62.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823117657,
+   "cpu_load": 17.9,
+   "cpu_temp": 83.0,
+   "cpu_freq": 4187,
+   "cpu_power": 21.7,
+   "gpu_temp": 62.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823118650,
+   "cpu_load": 12.9,
+   "cpu_temp": 67.0,
+   "cpu_freq": 2742,
+   "cpu_power": 24.1,
+   "gpu_temp": 62.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823119664,
+   "cpu_load": 7.3,
+   "cpu_temp": 77.0,
+   "cpu_freq": 2941,
+   "cpu_power": 19.7,
+   "gpu_temp": 62.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823120665,
+   "cpu_load": 8.9,
+   "cpu_temp": 67.0,
+   "cpu_freq": 2542,
+   "cpu_power": 20.0,
+   "gpu_temp": 62.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823121641,
+   "cpu_load": 14.1,
+   "cpu_temp": 67.0,
+   "cpu_freq": 3456,
+   "cpu_power": 18.7,
+   "gpu_temp": 62.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823122646,
+   "cpu_load": 12.1,
+   "cpu_temp": 66.0,
+   "cpu_freq": 2974,
+   "cpu_power": 23.5,
+   "gpu_temp": 62.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823123656,
+   "cpu_load": 8.2,
+   "cpu_temp": 66.0,
+   "cpu_freq": 3306,
+   "cpu_power": 19.7,
+   "gpu_temp": 62.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823124659,
+   "cpu_load": 14.1,
+   "cpu_temp": 80.0,
+   "cpu_freq": 4187,
+   "cpu_power": 17.6,
+   "gpu_temp": 62.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823125648,
+   "cpu_load": 9.5,
+   "cpu_temp": 79.0,
+   "cpu_freq": 4187,
+   "cpu_power": 18.5,
+   "gpu_temp": 61.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823126650,
+   "cpu_load": 10.2,
+   "cpu_temp": 65.0,
+   "cpu_freq": 3788,
+   "cpu_power": 18.7,
+   "gpu_temp": 61.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823127660,
+   "cpu_load": 7.7,
+   "cpu_temp": 65.0,
+   "cpu_freq": 4187,
+   "cpu_power": 17.8,
+   "gpu_temp": 61.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823128665,
+   "cpu_load": 11.4,
+   "cpu_temp": 94.0,
+   "cpu_freq": 4237,
+   "cpu_power": 23.4,
+   "gpu_temp": 61.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823129651,
+   "cpu_load": 10.5,
+   "cpu_temp": 65.0,
+   "cpu_freq": 3390,
+   "cpu_power": 16.8,
+   "gpu_temp": 61.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823130641,
+   "cpu_load": 7.5,
+   "cpu_temp": 64.0,
+   "cpu_freq": 2442,
+   "cpu_power": 15.7,
+   "gpu_temp": 61.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823131648,
+   "cpu_load": 13.3,
+   "cpu_temp": 65.0,
+   "cpu_freq": 4187,
+   "cpu_power": 19.2,
+   "gpu_temp": 61.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823132644,
+   "cpu_load": 16.7,
+   "cpu_temp": 85.0,
+   "cpu_freq": 3938,
+   "cpu_power": 29.5,
+   "gpu_temp": 61.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823133646,
+   "cpu_load": 15.1,
+   "cpu_temp": 92.0,
+   "cpu_freq": 3954,
+   "cpu_power": 27.9,
+   "gpu_temp": 61.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823134656,
+   "cpu_load": 20.1,
+   "cpu_temp": 68.0,
+   "cpu_freq": 2276,
+   "cpu_power": 27.1,
+   "gpu_temp": 61.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823135660,
+   "cpu_load": 10.4,
+   "cpu_temp": 94.0,
+   "cpu_freq": 4204,
+   "cpu_power": 21.1,
+   "gpu_temp": 61.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823136662,
+   "cpu_load": 8.2,
+   "cpu_temp": 64.0,
+   "cpu_freq": 3489,
+   "cpu_power": 16.7,
+   "gpu_temp": 61.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823137666,
+   "cpu_load": 7.9,
+   "cpu_temp": 65.0,
+   "cpu_freq": 3738,
+   "cpu_power": 16.4,
+   "gpu_temp": 61.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823138664,
+   "cpu_load": 9.1,
+   "cpu_temp": 64.0,
+   "cpu_freq": 4087,
+   "cpu_power": 17.1,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823139656,
+   "cpu_load": 12.8,
+   "cpu_temp": 66.0,
+   "cpu_freq": 3124,
+   "cpu_power": 25.1,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823140664,
+   "cpu_load": 7.5,
+   "cpu_temp": 64.0,
+   "cpu_freq": 3938,
+   "cpu_power": 15.8,
+   "gpu_temp": 61.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823141638,
+   "cpu_load": 8.5,
+   "cpu_temp": 72.0,
+   "cpu_freq": 4204,
+   "cpu_power": 19.0,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823142649,
+   "cpu_load": 12.4,
+   "cpu_temp": 67.0,
+   "cpu_freq": 3439,
+   "cpu_power": 22.5,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823143648,
+   "cpu_load": 9.9,
+   "cpu_temp": 73.0,
+   "cpu_freq": 3439,
+   "cpu_power": 22.7,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823144653,
+   "cpu_load": 9.9,
+   "cpu_temp": 71.0,
+   "cpu_freq": 3738,
+   "cpu_power": 22.7,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823145655,
+   "cpu_load": 8.7,
+   "cpu_temp": 91.0,
+   "cpu_freq": 4204,
+   "cpu_power": 19.1,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823146655,
+   "cpu_load": 8.6,
+   "cpu_temp": 64.0,
+   "cpu_freq": 3838,
+   "cpu_power": 19.8,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823147666,
+   "cpu_load": 14.8,
+   "cpu_temp": 68.0,
+   "cpu_freq": 3539,
+   "cpu_power": 16.8,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823148676,
+   "cpu_load": 11.4,
+   "cpu_temp": 66.0,
+   "cpu_freq": 3489,
+   "cpu_power": 26.9,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823149651,
+   "cpu_load": 13.7,
+   "cpu_temp": 96.0,
+   "cpu_freq": 3240,
+   "cpu_power": 20.6,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823150647,
+   "cpu_load": 12.2,
+   "cpu_temp": 65.0,
+   "cpu_freq": 3257,
+   "cpu_power": 28.0,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823151638,
+   "cpu_load": 10.0,
+   "cpu_temp": 82.0,
+   "cpu_freq": 3589,
+   "cpu_power": 19.9,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823152643,
+   "cpu_load": 11.1,
+   "cpu_temp": 82.0,
+   "cpu_freq": 4204,
+   "cpu_power": 20.5,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823153650,
+   "cpu_load": 8.6,
+   "cpu_temp": 75.0,
+   "cpu_freq": 4187,
+   "cpu_power": 20.8,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823154658,
+   "cpu_load": 9.2,
+   "cpu_temp": 70.0,
+   "cpu_freq": 4187,
+   "cpu_power": 17.5,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823155660,
+   "cpu_load": 8.2,
+   "cpu_temp": 64.0,
+   "cpu_freq": 4137,
+   "cpu_power": 16.1,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823156666,
+   "cpu_load": 7.7,
+   "cpu_temp": 80.0,
+   "cpu_freq": 4187,
+   "cpu_power": 19.7,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823157652,
+   "cpu_load": 9.3,
+   "cpu_temp": 69.0,
+   "cpu_freq": 4187,
+   "cpu_power": 18.5,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823158659,
+   "cpu_load": 10.2,
+   "cpu_temp": 67.0,
+   "cpu_freq": 3971,
+   "cpu_power": 18.1,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823159660,
+   "cpu_load": 8.3,
+   "cpu_temp": 69.0,
+   "cpu_freq": 3090,
+   "cpu_power": 20.7,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823160657,
+   "cpu_load": 12.4,
+   "cpu_temp": 70.0,
+   "cpu_freq": 2891,
+   "cpu_power": 16.0,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  },
+  {
+   "t": 1796823161648,
+   "cpu_load": 14.4,
+   "cpu_temp": 84.0,
+   "cpu_freq": 4220,
+   "cpu_power": 22.8,
+   "gpu_temp": 60.0,
+   "alerts": {}
+  }
+ ],
+ "events": [
+  {
+   "ts": 1796823015289,
+   "metric": "cpu_temp",
+   "title": "Температура CPU",
+   "level": "crit",
+   "prev": "ok",
+   "value": 97.0,
+   "unit": "°C",
+   "threshold": 85,
+   "message": "КРИТИЧНО: Температура CPU 97 °C (поріг 85 °C)"
+  },
+  {
+   "ts": 1796823023972,
+   "metric": "cpu_load",
+   "title": "Завантаження CPU",
+   "level": "crit",
+   "prev": "ok",
+   "value": 100.0,
+   "unit": "%",
+   "threshold": 98,
+   "message": "КРИТИЧНО: Завантаження CPU 100 % (поріг 98 %)"
+  },
+  {
+   "ts": 1796823060254,
+   "metric": "ram_percent",
+   "title": "Оперативна пам'ять",
+   "level": "ok",
+   "prev": "warn",
+   "value": 81.0,
+   "unit": "%",
+   "threshold": 85,
+   "message": "Норма: Оперативна пам'ять 81 % (нижче порогу 85 %)"
+  },
+  {
+   "ts": 1796823111663,
+   "metric": "cpu_temp",
+   "title": "Температура CPU",
+   "level": "ok",
+   "prev": "crit",
+   "value": 67.0,
+   "unit": "°C",
+   "threshold": 75,
+   "message": "Норма: Температура CPU 67 °C (нижче порогу 75 °C)"
+  },
+  {
+   "ts": 1796823111663,
+   "metric": "cpu_load",
+   "title": "Завантаження CPU",
+   "level": "ok",
+   "prev": "crit",
+   "value": 10.8,
+   "unit": "%",
+   "threshold": 90,
+   "message": "Норма: Завантаження CPU 11 % (нижче порогу 90 %)"
+  }
+ ]
+}

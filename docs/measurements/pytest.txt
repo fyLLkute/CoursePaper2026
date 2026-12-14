@@ -1,0 +1,29 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.0, pytest-9.2.0, pluggy-1.7.0 -- D:\Курссс\agent\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Курссс
+collecting ... collected 21 items
+
+agent/tests/test_integration.py::test_agent_publishes_all_topics PASSED  [  4%]
+agent/tests/test_integration.py::test_telemetry_sequence_has_no_gaps PASSED [  9%]
+agent/tests/test_integration.py::test_alert_event_and_retained_log PASSED [ 14%]
+agent/tests/test_integration.py::test_ping_pong_round_trip PASSED        [ 19%]
+agent/tests/test_integration.py::test_web_server_serves_app_and_config PASSED [ 23%]
+agent/tests/test_integration.py::test_graceful_stop_publishes_offline PASSED [ 28%]
+agent/tests/test_integration.py::test_last_will_on_crash PASSED          [ 33%]
+agent/tests/test_units.py::test_parse_lhm_value_formats PASSED           [ 38%]
+agent/tests/test_units.py::test_extract_cpu_prefers_package_and_averages_core_clocks PASSED [ 42%]
+agent/tests/test_units.py::test_extract_gpu_prefers_discrete_card PASSED [ 47%]
+agent/tests/test_units.py::test_extract_gpu_absent PASSED                [ 52%]
+agent/tests/test_units.py::test_nvml_reinit_is_rate_limited PASSED       [ 57%]
+agent/tests/test_units.py::test_alert_requires_sustain_time PASSED       [ 61%]
+agent/tests/test_units.py::test_short_spike_is_ignored PASSED            [ 66%]
+agent/tests/test_units.py::test_hysteresis_keeps_level_near_threshold PASSED [ 71%]
+agent/tests/test_units.py::test_disabled_and_missing_metrics PASSED      [ 76%]
+agent/tests/test_units.py::test_disk_metric_uses_fullest_disk PASSED     [ 80%]
+agent/tests/test_units.py::test_downsample_averages_buckets_and_skips_none PASSED [ 85%]
+agent/tests/test_units.py::test_make_pc_id PASSED                        [ 90%]
+agent/tests/test_units.py::test_load_config_merges_defaults PASSED       [ 95%]
+agent/tests/test_units.py::test_load_config_creates_default_file PASSED  [100%]
+
+============================= 21 passed in 23.37s =============================

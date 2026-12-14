@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Збирання exe (PyInstaller)
+agent/build/
+agent/dist/
+*.spec
+
+# Локальні дані агента
+agent/alerts_log.json
+*.csv
+
+# Архіви
+*.zip
+
+# Готові документи (збираються скриптом docs/build) і тимчасові файли Word
+docs/*.docx
+docs/*.pdf
+~$*

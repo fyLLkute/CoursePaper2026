@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f9f9f9" media="(prefers-color-scheme: light)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>PC Monitor</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+      <span>PC Monitor</span>
+    </div>
+    <label class="pc-select-wrap">
+      <span class="sr-only">Комп'ютер</span>
+      <select id="pcSelect"></select>
+    </label>
+    <button id="settingsBtn" class="icon-btn" aria-label="Налаштування" title="Налаштування">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+    </button>
+  </header>
+
+  <div class="statusline">
+    <span id="conn" class="conn" data-state="connecting"><span class="dot"></span><span id="connText">Підключення…</span></span>
+    <span id="pcState" class="pc-state"></span>
+  </div>
+
+  <main>
+    <section id="emptyState" class="empty">
+      <h2>Очікування даних</h2>
+      <p id="emptyText">Підключення до брокера…</p>
+    </section>
+
+    <div id="dashboard" hidden>
+      <section id="alertBanner" class="banner" hidden aria-live="polite"></section>
+
+      <section class="tiles">
+        <article class="tile" id="tileCpu">
+          <header><h3>Процесор</h3><span class="chip" data-for="cpu"></span></header>
+          <div class="heroes">
+            <div class="hero"><span class="hero-val" id="cpuLoad">—</span><span class="hero-lbl">завантаження</span></div>
+            <div class="hero"><span class="hero-val" id="cpuTemp">—</span><span class="hero-lbl">температура</span></div>
+          </div>
+          <div class="meter"><span id="cpuMeter"></span></div>
+          <div class="cores" id="cpuCores" aria-label="Завантаження ядер"></div>
+          <dl class="details"><dt>Частота</dt><dd id="cpuFreq">—</dd><dt>Потужність</dt><dd id="cpuPower">—</dd></dl>
+          <p class="hint" id="cpuTempHint" hidden>Температура недоступна: запустіть LibreHardwareMonitor з веб-сервером.</p>
+        </article>
+
+        <article class="tile" id="tileGpu">
+          <header><h3>Відеокарта</h3><span class="chip" data-for="gpu"></span></header>
+          <div class="heroes">
+            <div class="hero"><span class="hero-val" id="gpuLoad">—</span><span class="hero-lbl">завантаження</span></div>
+            <div class="hero"><span class="hero-val" id="gpuTemp">—</span><span class="hero-lbl">температура</span></div>
+          </div>
+          <div class="meter"><span id="gpuMeter"></span></div>
+          <dl class="details"><dt>Пам'ять</dt><dd id="gpuMem">—</dd><dt>Потужність</dt><dd id="gpuPower">—</dd></dl>
+          <p class="hint" id="gpuName"></p>
+        </article>
+
+        <article class="tile" id="tileRam">
+          <header><h3>Оперативна пам'ять</h3><span class="chip" data-for="ram"></span></header>
+          <div class="heroes">
+            <div class="hero"><span class="hero-val" id="ramPct">—</span><span class="hero-lbl">зайнято</span></div>
+          </div>
+          <div class="meter"><span id="ramMeter"></span></div>
+          <dl class="details"><dt>Використано</dt><dd id="ramUsed">—</dd><dt>Усього</dt><dd id="ramTotal">—</dd></dl>
+        </article>
+
+        <article class="tile" id="tileNet">
+          <header><h3>Мережа</h3></header>
+          <div class="heroes">
+            <div class="hero"><span class="hero-val" id="netDown">—</span><span class="hero-lbl">↓ отримано</span></div>
+            <div class="hero"><span class="hero-val" id="netUp">—</span><span class="hero-lbl">↑ відправлено</span></div>
+          </div>
+          <dl class="details"><dt>Час роботи ПК</dt><dd id="uptime">—</dd></dl>
+        </article>
+
+        <article class="tile tile-wide" id="tileDisks">
+          <header><h3>Диски</h3><span class="chip" data-for="disk"></span></header>
+          <div id="disks" class="disks"></div>
+        </article>
+      </section>
+
+      <section class="charts">
+        <div class="charts-head">
+          <h2>Історія</h2>
+          <div class="segmented" role="radiogroup" aria-label="Період" id="rangeSel">
+            <button role="radio" data-range="60">1 хв</button>
+            <button role="radio" data-range="300">5 хв</button>
+            <button role="radio" data-range="900">15 хв</button>
+            <button role="radio" data-range="1800">30 хв</button>
+          </div>
+        </div>
+        <figure class="chart-card"><figcaption>Завантаження, %</figcaption><div class="chart" id="chartLoad"></div></figure>
+        <figure class="chart-card"><figcaption>Температура, °C</figcaption><div class="chart" id="chartTemp"></div></figure>
+        <figure class="chart-card"><figcaption>Оперативна пам'ять, %</figcaption><div class="chart" id="chartRam"></div></figure>
+        <figure class="chart-card"><figcaption>Мережа, швидкість</figcaption><div class="chart" id="chartNet"></div></figure>
+      </section>
+
+      <section class="panel">
+        <h2>Журнал попереджень</h2>
+        <ol id="alertLog" class="alert-log"><li class="muted">Попереджень ще не було.</li></ol>
+      </section>
+
+      <section class="panel">
+        <h2>Діагностика зв'язку</h2>
+        <dl class="details diag">
+          <dt>Брокер</dt><dd id="dBroker">—</dd>
+          <dt>Затримка «туди-назад» (RTT)</dt><dd id="dRtt">—</dd>
+          <dt>Затримка в один бік</dt><dd id="dOneWay">—</dd>
+          <dt>Вимірів RTT</dt><dd id="dRttCount">0</dd>
+          <dt>Отримано пакетів</dt><dd id="dRecv">0</dd>
+          <dt>Втрачено пакетів</dt><dd id="dLost">0</dd>
+          <dt>Агент</dt><dd id="dAgent">—</dd>
+        </dl>
+        <p class="hint">Кожні 2 с телефон надсилає агентові ping, агент одразу відповідає pong. RTT — час між ними за годинником телефона; затримка в один бік ≈ RTT / 2.</p>
+      </section>
+    </div>
+  </main>
+
+  <dialog id="settings">
+    <form method="dialog" id="settingsForm">
+      <h2>Налаштування</h2>
+      <label>Адреса брокера (WebSocket)
+        <input name="url" type="text" inputmode="url" autocomplete="off" placeholder="ws://192.168.0.10:9001">
+      </label>
+      <label>Логін <input name="username" type="text" autocomplete="username"></label>
+      <label>Пароль <input name="password" type="password" autocomplete="current-password"></label>
+      <label>Префікс топіків <input name="prefix" type="text" placeholder="pcmon"></label>
+      <label class="check"><input name="sound" type="checkbox"> Звук при попередженні</label>
+      <label class="check"><input name="vibrate" type="checkbox"> Вібрація при попередженні</label>
+      <label class="check" id="notifyRow"><input name="notify" type="checkbox"> Системні сповіщення</label>
+      <p class="hint">Для хмарного брокера (HiveMQ Cloud) адреса має вигляд wss://&lt;кластер&gt;.hivemq.cloud:8884/mqtt</p>
+      <div class="actions">
+        <button type="button" id="testSound" class="btn-ghost">Перевірити звук</button>
+        <span class="spacer"></span>
+        <button value="cancel" class="btn-ghost">Скасувати</button>
+        <button value="save" class="btn-primary" id="saveSettings">Зберегти</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- mqtt.js підвантажує app.js: спершу локальну копію (web/vendor), інакше — з CDN -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>

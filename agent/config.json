@@ -1,0 +1,69 @@
+{
+  "pc_id": "",
+  "display_name": "",
+  "interval_s": 1.0,
+  "mqtt": {
+    "host": "localhost",
+    "port": 1883,
+    "username": "",
+    "password": "",
+    "tls": false,
+    "topic_prefix": "pcmon",
+    "keepalive": 30
+  },
+  "lhm_url": "http://localhost:8085/data.json",
+  "use_nvml": true,
+  "web": {
+    "enabled": true,
+    "port": 8080,
+    "broker_ws_url": ""
+  },
+  "history": {
+    "minutes": 30,
+    "publish_every_s": 15,
+    "step_s": 5
+  },
+  "csv_log": {
+    "enabled": false,
+    "dir": "logs"
+  },
+  "alerts": {
+    "cpu_temp": {
+      "warn": 75,
+      "crit": 85,
+      "hysteresis": 3,
+      "sustain_s": 3
+    },
+    "gpu_temp": {
+      "warn": 75,
+      "crit": 85,
+      "hysteresis": 3,
+      "sustain_s": 3
+    },
+    "cpu_load": {
+      "warn": 90,
+      "crit": 98,
+      "hysteresis": 5,
+      "sustain_s": 10
+    },
+    "gpu_load": {
+      "warn": 95,
+      "crit": 99,
+      "hysteresis": 5,
+      "sustain_s": 10,
+      "enabled": false
+    },
+    "ram_percent": {
+      "warn": 85,
+      "crit": 95,
+      "hysteresis": 3,
+      "sustain_s": 5
+    },
+    "disk_percent": {
+      "warn": 90,
+      "crit": 97,
+      "hysteresis": 1,
+      "sustain_s": 5
+    }
+  }
+}
